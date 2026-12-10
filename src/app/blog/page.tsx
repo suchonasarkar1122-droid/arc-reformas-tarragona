@@ -19,6 +19,16 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    slug: "precio-reformar-cocina-tarragona",
+    title: "Cuánto cuesta reformar una cocina en Tarragona: precios orientativos y partidas",
+    excerpt:
+      "Rangos orientativos para renovar, reformar por completo o abrir la cocina al salón en pisos del Eixample, la Part Alta o Sant Pere i Sant Pau, con las partidas que más pesan y cómo ajustar el presupuesto.",
+    image: "/images/blog/precio-reformar-cocina-tarragona.webp",
+    imageAlt: "Cuánto cuesta reformar una cocina en Tarragona",
+    date: "10 diciembre 2026",
+    category: "Guía de precios",
+  },
+  {
     slug: "humedades-condensacion-pisos-antiguos-tarragona",
     title: "Humedades y condensación en pisos antiguos de Tarragona: qué hacer antes del invierno",
     excerpt:
